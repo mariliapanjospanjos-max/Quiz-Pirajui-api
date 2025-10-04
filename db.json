@@ -1,0 +1,26 @@
+{
+  "resultados": [
+    {
+      "id": "705a",
+      "ra": "12",
+      "nome": "Fred",
+      "materia": "historia",
+      "acertos": 25,
+      "erros": 0,
+      "desempenho": 100,
+      "nota_final": 10,
+      "_token": "{{ csrf_token() }}"
+    },
+    {
+      "id": "1840",
+      "ra": "21",
+      "nome": "Rosana",
+      "materia": "geografia",
+      "acertos": 25,
+      "erros": 3,
+      "desempenho": 89.29,
+      "nota_final": 8.9,
+      "_token": "{{ csrf_token() }}"
+    }
+  ]
+}
